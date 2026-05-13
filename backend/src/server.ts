@@ -1,11 +1,14 @@
 import dotenv from 'dotenv';
-// Load environment variables from .env file at the very beginning
-dotenv.config();
+import path from 'path';
+// Load environment variables from root .env file
+dotenv.config({ path: path.join(__dirname, '../../.env') });
 
 import express, { Request, Response, NextFunction } from 'express';
 import cors from 'cors';
 import morgan from 'morgan';
 import metricsRoutes from './routes/metrics';
+import gatewayMetricsRoutes from './routes/gatewayMetrics';
+import anomalyDetectionRoutes from './routes/anomalyDetection';
 import { connectToDatabase } from './db/mongo';
 
 // Server configuration
@@ -31,6 +34,8 @@ connectToDatabase()
 
 // Routes
 app.use('/api/metrics', metricsRoutes);
+app.use('/api/gateway-metrics', gatewayMetricsRoutes);
+app.use('/api/anomaly-detection', anomalyDetectionRoutes);
 
 // Error handling middleware
 app.use((err: Error, req: Request, res: Response, next: NextFunction) => {

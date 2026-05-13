@@ -1,0 +1,4 @@
+# Python dependencies for Healthcare Gateway Data Generator
+mimesis>=12.0.0
+pymongo>=4.6.0
+python-dotenv>=1.0.0

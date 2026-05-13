@@ -1,0 +1,30 @@
+{
+  "name": "healthcare-gateway-monitoring",
+  "version": "1.0.0",
+  "description": "Real-time anomaly detection for healthcare API gateways",
+  "private": true,
+  "scripts": {
+    "setup": "npm run setup:backend && npm run setup:frontend && npm run setup:python",
+    "setup:backend": "cd backend && npm install",
+    "setup:frontend": "cd system-monitor && npm install",
+    "setup:python": "echo 'Python setup: cd Tracking && python -m venv venv && source venv/bin/activate (or venv\\Scripts\\activate on Windows) && pip install -r requirements.txt'",
+    "start": "concurrently \"npm run start:backend\" \"npm run start:frontend\"",
+    "start:backend": "cd backend && npm run dev",
+    "start:frontend": "cd system-monitor && npm start",
+    "dev": "npm start",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd system-monitor && npm start"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "mongodb",
+    "anomaly-detection",
+    "healthcare",
+    "monitoring",
+    "real-time-analytics"
+  ],
+  "author": "",
+  "license": "MIT"
+}

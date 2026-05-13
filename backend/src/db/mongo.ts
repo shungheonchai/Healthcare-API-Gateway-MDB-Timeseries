@@ -1,10 +1,10 @@
 import { MongoClient, Db } from 'mongodb';
 
 // MongoDB connection URI
-const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/hpns';
+const MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/HPNS';
 
 // Database name
-const DB_NAME = process.env.MONGO_DB_NAME || 'hpns';
+const DB_NAME = process.env.MONGO_DB_NAME || 'HPNS';
 
 // MongoDB client instance
 let client: MongoClient | null = null;

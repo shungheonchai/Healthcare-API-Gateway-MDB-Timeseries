@@ -1,0 +1,69 @@
+# Archive (old scripts and session notes - not needed for setup)
+archive/
+
+# Session notes (temporary files from development)
+START_HERE.txt
+SUMMARY_SESSION_*.md
+FIELD_RENAME_SUMMARY.md
+PIPELINE_OPTIMIZATION.md
+QUICK_REFERENCE.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnp/
+.pnp.js
+
+# React build
+/system-monitor/build/
+/frontend/build/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+*.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Logs
+logs/
+*.log
+
+# Testing
+coverage/
+.nyc_output/
+
+# MongoDB
+*.mongodb
+
+# Temporary files
+tmp/
+temp/
+*.tmp
